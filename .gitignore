@@ -1,2 +1,6 @@
 .idea
 /frontend/package-lock.json
+# Env files
+.env
+.env.*
+!.env.example
